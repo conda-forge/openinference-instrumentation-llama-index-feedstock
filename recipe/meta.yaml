@@ -1,5 +1,5 @@
 {% set name = "openinference-instrumentation-llama-index" %}
-{% set version = "4.7.14" %}
+{% set version = "4.7.15" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/openinference_instrumentation_llama_index-{{ version }}.tar.gz
-  sha256: fdece9fd06a6e98f5605a149562d9f42539b03233bdbca22ac76e2759236bb74
+  sha256: c0902855c7c00c23b62945c1c671dcdad3a4d7a8a078a627aa0cd8751b3bd37b
 
 build:
   noarch: python
